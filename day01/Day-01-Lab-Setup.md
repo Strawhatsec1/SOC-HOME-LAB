@@ -257,4 +257,4 @@ What this showed:
 - [ ] Deploy the **Wazuh** manager and agents, and forward the Sysmon logs
 - [ ] Enable **Suricata** on OPNsense (Services -> Intrusion Detection, ET Open rules)
 - [ ] Install the `os-wazuh-agent` plugin on OPNsense
-- [ ] Run the first attacks against GOAD and check the detections
+
